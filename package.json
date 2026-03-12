@@ -1,0 +1,15 @@
+{
+  "name": "perma-cron",
+  "version": "1.0.0",
+  "description": "Permanent cron jobs for Claude Code via macOS launchd",
+  "main": "manage.js",
+  "bin": {
+    "perma-cron": "./manage.js"
+  },
+  "scripts": {
+    "install": "node install.js",
+    "list": "node manage.js list",
+    "test": "node manage.js test"
+  },
+  "license": "MIT"
+}
